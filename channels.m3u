@@ -1,0 +1,4 @@
+#EXTM3U
+# Replace the example.com lines with your real channels. Keep this file private.
+#EXTINF:-1 tvg-name="示例频道" group-title="示例",示例频道
+https://example.com/streams/example.m3u8
